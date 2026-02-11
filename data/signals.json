@@ -1,0 +1,155 @@
+[
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19127,
+        "sl": 1.18927,
+        "tp": 1.19527,
+        "time": "2026-02-11 08:16:36",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19142,
+        "sl": 1.18942,
+        "tp": 1.19542,
+        "time": "2026-02-11 08:35:13",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19143,
+        "sl": 1.18943,
+        "tp": 1.19543,
+        "time": "2026-02-11 08:38:54",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19158,
+        "sl": 1.18958,
+        "tp": 1.19558,
+        "time": "2026-02-11 08:45:25",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19138,
+        "sl": 1.18938,
+        "tp": 1.19538,
+        "time": "2026-02-11 08:51:32",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19137,
+        "sl": 1.18937,
+        "tp": 1.19537,
+        "time": "2026-02-11 08:56:00",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19147,
+        "sl": 1.18947,
+        "tp": 1.19547,
+        "time": "2026-02-11 09:15:21",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19173,
+        "sl": 1.18973,
+        "tp": 1.19573,
+        "time": "2026-02-11 09:28:08",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "BUY",
+        "entry": 1.19151,
+        "sl": 1.18951,
+        "tp": 1.19551,
+        "time": "2026-02-11 09:48:28",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.19088,
+        "sl": 1.19288,
+        "tp": 1.18688,
+        "time": "2026-02-11 13:01:49",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.19068,
+        "sl": 1.19268,
+        "tp": 1.18668,
+        "time": "2026-02-11 13:14:23",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18567,
+        "sl": 1.18767,
+        "tp": 1.18167,
+        "time": "2026-02-11 17:13:21",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18573,
+        "sl": 1.18773,
+        "tp": 1.18173,
+        "time": "2026-02-11 17:15:18",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18666,
+        "sl": 1.18866,
+        "tp": 1.18266,
+        "time": "2026-02-11 17:27:25",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18709,
+        "sl": 1.18909,
+        "tp": 1.18309,
+        "time": "2026-02-11 17:32:38",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18713,
+        "sl": 1.18913,
+        "tp": 1.18313,
+        "time": "2026-02-11 17:33:41",
+        "status": "OPEN"
+    },
+    {
+        "pair": "EURUSD",
+        "type": "SELL",
+        "entry": 1.18773,
+        "sl": 1.18973,
+        "tp": 1.18373,
+        "time": "2026-02-11 17:40:15",
+        "status": "OPEN"
+    }
+]
